@@ -1,0 +1,14 @@
+# Build output
+build/
+
+# Local runtime artifacts
+operation.log
+operation.log.1
+*.bak
+
+# OS / editor noise
+Thumbs.db
+Desktop.ini
+.vs/
+.vscode/
+*.user

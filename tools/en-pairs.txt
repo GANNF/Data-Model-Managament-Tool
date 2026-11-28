@@ -1,0 +1,1033 @@
+﻿文件|File
+编辑|Edit
+视图|View
+模型|Model
+工具|Tools
+帮助|Help
+新建模型|New Model
+打开模型…|Open Model…
+保存|Save
+另存为…|Save As…
+导入 Excel…|Import Excel…
+导出 Excel 工作簿…|Export Excel Workbook…
+导出模型报告 (PDF)…|Export Report (PDF)…
+导出|Export
+退出|Exit
+撤销|Undo
+重做|Redo
+复制实体|Duplicate Entity
+复制|Copy
+粘贴|Paste
+删除选中|Delete Selected
+查找实体|Find Entity
+适应画布|Fit Canvas
+放大|Zoom In
+缩小|Zoom Out
+平铺当前区域|Tile Region
+新建区域|New Region
+概念模型|Conceptual
+逻辑模型|Logical
+物理模型|Physical
+模型设置…|Settings…
+词根库…|Word Roots…
+生成建表脚本…|Generate DDL…
+使用指南|Guide
+关于 Data Model Management Tool|About Data Model Management Tool
+界面语言|Language
+简体中文|Simplified Chinese
+繁體中文|Traditional Chinese
+新建实体|New Entity
+建立关系|New Relation
+变更日志|Change Log
+实体背景色|Entity Color
+字段字体颜色（先选择字段）|Field Color (select a field first)
+导出 Excel / 模型报告|Export Excel / Report
+保存 (Ctrl+S)|Save (Ctrl+S)
+撤销 (Ctrl+Z)|Undo (Ctrl+Z)
+重做 (Ctrl+Y)|Redo (Ctrl+Y)
+新建实体 (Ctrl+E)|New Entity (Ctrl+E)
+建立关系 (Ctrl+R)|New Relation (Ctrl+R)
+平铺当前区域 (Ctrl+L)|Tile Region (Ctrl+L)
+适应画布 (Ctrl+0)|Fit Canvas (Ctrl+0)
+生成 DDL (Ctrl+G)|Generate DDL (Ctrl+G)
+当前模型|Current Model
+未命名|Untitled
+未命名模型|Untitled Model
+未保存|Unsaved
+全部模型|All Models
+模型区域|Model Regions
+区域|Region
+实体|Entity
+字段|Field
+关系|Relation
+分区|Partition
+示例|Example
+搜索|Search
+搜索结果|Search Results
+试试实体名、表名或字段名|Search entities, tables or fields
+全部展开|Expand All
+全部折叠|Collapse All
+创建第一个分层区域|Create your first region
+暂无区域，点击上方 + 创建|No regions yet - click + above
+尚未创建区域|No regions yet
+点击右上角 + 自定义\n分层名称与识别色|Click + at the top right to define\nlayer names and colors
+区域完全自定义，可自由命名 ODS、明细层、汇总层、财务域等分层。|Regions are fully customizable: ODS, detail, summary, finance, etc.
+准备数据…|Preparing data…
+正在导入 Excel|Importing Excel
+单库项目（|Single-database project (
+多库项目（|Multi-database project (
+示例模型 · 可另存为 .dmt|Sample model · can be saved as .dmt
+未命名模型 · 可另存为 .dmt|Untitled model · can be saved as .dmt
+逻辑实体|Logical entity
+概念实体|Conceptual entity
+个实体|entities
+个字段|fields
+个关系|relations
+个词根|word roots
+项|items
+行|lines
+条关联关系。|related relations.
+等共|and more, total
+共|total
+新建数据实体|New Entity
+编辑数据实体|Edit Entity
+快速编辑字段|Quick Edit Field
+索引设置|Indexes
+生成建表脚本|Generate DDL
+选择数据实体|Select Entities
+模型变更日志|Change Log
+模型设置|Model Settings
+维护词根库|Word Roots
+选择数据实体背景色|Entity Background Color
+选择字段字体颜色|Field Font Color
+未保存的修改|Unsaved Changes
+删除实体|Delete Entity
+删除关系|Delete Relation
+删除区域|Delete Region
+编辑区域|Edit Region
+新建模型区域|New Region
+编辑模型区域|Edit Region
+编辑词根|Edit Word Root
+编辑关系|Edit Relation
+取消|Cancel
+确定|OK
+关闭|Close
+删除|Delete
+新增|Add
+保存修改|Save Changes
+创建实体|Create
+不保存|Don't Save
+默认|Default
+自动|Auto
+可选|Optional
+上移|Move Up
+下移|Move Down
+重命名|Rename
+复制到剪贴板失败。|Failed to copy to clipboard.
+已复制到剪贴板|Copied to clipboard
+已复制|Copied
+已粘贴|Pasted
+中文名称|Name
+英文名称|Code
+数据类型|Type
+长度|Length
+精度|Precision
+小数位|Scale
+主键|Primary Key
+非空|Not Null
+自增|Auto Increment
+备注|Comment
+默认值|Default Value
+默认值（原样输出）|Default (verbatim)
+字段中文名称|Field Name
+字段英文名称 / 物理字段|Field Code
+字段颜色|Color
+字段备注|Field Comment
+字段业务含义|Field Description
+字段属性|Field Properties
+字段定义|Field Definition
+物理表名|Table Name
+实体逻辑名称 *|Entity Name *
+实体业务含义|Entity Description
+业务说明|Description
+所属区域|Region
+跟随模型默认|Follow model default
+实体字体|Entity Font
+当前字段字体|Current Field Font
+实体配色|Entity Colors
+使用内置色板；默认表示自动配色|Built-in palette; Default = auto colors
+尚无字段，点击“新增字段”开始|No fields yet - click Add Field
+新增字段|Add Field
+删除字段|Delete Field
+索引…|Indexes…
+生成物理名|Generate Name
+主键编号|Primary Key Column
+主键标识|Primary Key
+物理字段|Physical Field
+关系定义|Relation Definition
+关系名称|Relation Name
+关系基数|Cardinality
+一对一|One-to-One
+一对多|One-to-Many
+多对多|Many-to-Many
+源实体（1 端）|Source Entity (1)
+目标实体（N 端 / 外键表）|Target Entity (N / FK table)
+目标表持有外键|Target table holds the FK
+物理外键（实线，并写入 DDL）|Physical FK (solid line, written to DDL)
+共享主键|Shared primary key
+生成关系中间表|Generate bridge table
+生成 N:M 关系中间表|Generate N:M bridge table
+源实体和目标实体不能相同。|Source and target must differ.
+请选择源实体和目标实体。|Select source and target.
+索引名称|Index Name
+主键索引|Primary Index
+唯一索引|Unique Index
+普通索引|Normal Index
+可选字段|Available Fields
+已选字段|Selected Fields
+新增索引|Add Index
+索引名称重复：|Duplicate index name: 
+每个索引都需要名称和至少一个字段。|Each index needs a name and at least one field.
+主键索引由主键自动生成，不能删除。|Primary index is auto-generated and cannot be deleted.
+暂无索引，点击“新增索引”|No indexes yet - click Add Index
+索引定义（主键索引由主键自动生成，一个数据实体只能有一个主键索引。其他索引可按需定义）|Index definition (the primary index is auto-generated; each entity has exactly one primary index; other indexes as needed)
+模型名称|Model Name
+模型名称 *|Model Name *
+模型说明|Model Description
+模型说明（可选）|Description (optional)
+模型作者|Author
+数据库|Database
+数据库类型|Database Type
+分层编码 *|Layer Code *
+分层编码用于物理表名前缀与路径变量 ${layer}，例如 ODS、DWD、财务域。|Layer code prefixes physical table names and the ${layer} path variable, e.g. ODS, DWD, finance.
+识别色|Color
+创建区域|Create Region
+保存区域|Save Region
+区域名称 *|Region Name *
+区域信息|Region Info
+区域名称不能为空。|Region name is required.
+区域名称已存在。|Region name already exists.
+请填写分层编码，例如 ODS、DWD 或自定义编码。|Enter a layer code, e.g. ODS, DWD or a custom code.
+至少需要保留一个模型区域|Keep at least one model region.
+模型名称不能为空。|Model name is required.
+模型设置已更新|Settings updated
+模型与数据库|Model & Database
+目标与选项|Target & Options
+基本信息|Basic Info
+属性|Properties
+语义说明|Semantics
+修饰词|Modifier
+度量|Measure
+业务实体|Business Entity
+中文词根|Chinese Root
+英文缩写|Abbreviation
+英文缩写 *|Abbreviation *
+分类|Category
+说明|Description
+动作|Action
+词根|Word Root
+词根定义|Word Root Definition
+词根与缩写|Roots & Abbreviations
+搜索词根 / 缩写 / 说明|Search roots / abbreviations / descriptions
+新增词根|Add Root
+保存词根|Save Root
+导出词根库|Export Roots
+导入词根库|Import Roots
+补充默认词根|Add Default Roots
+自动补充|Auto-fill
+默认词根已全部存在。|All default roots already exist.
+已补充|Added
+个默认词根。|default roots.
+没有匹配的词根|No matching root
+没有匹配的实体|No matching entity
+词根库中没有完整匹配，未生成物理名。|No complete root match; physical name was not generated.
+逻辑名自动匹配词根|Logical names auto-match roots
+例如：客户|e.g. Customer
+例如：客户明细|e.g. Customer Detail
+例如：CUST|e.g. CUST
+例如：客户下单（可选）|e.g. Customer Order (optional)
+例如：ODS、DWD、DWS 或自定义编码|e.g. ODS, DWD, DWS or a custom code
+例如：客户主题域 / 汇总层|e.g. Customer domain / summary layer
+示例：客户编号 → CUST_ID，销售金额 → SALE_AMT。|Example: Customer ID → CUST_ID, Sales Amount → SALE_AMT.
+词根决定中文逻辑名的物理命名，例如 客户编号 → CUST_ID、销售金额 → SALE_AMT。|Word roots drive physical names for Chinese logical names, e.g. 客户编号 → CUST_ID, 销售金额 → SALE_AMT.
+SQL 预览|SQL Preview
+SQL 行数|SQL Lines
+建表对象|Tables
+生成范围|Scope
+生成表与字段注释|Table & column comments
+生成外键约束|Foreign key constraints
+生成分区与存储路径|Partition & storage paths
+生成关系中间表|Bridge tables
+包含 DROP TABLE 语句|Include DROP TABLE statements
+限定 Schema 前缀|Qualify schema
+复制 SQL|Copy SQL
+保存 .sql|Save .sql
+生成 DDL|Generate DDL
+选择数据实体…|Select entities…
+选择需要生成 DDL 的数据实体|Select entities for DDL
+左侧选择后点击 > 移至右侧，生成 DDL 以右侧为准。|Pick entities on the left and move them with >; DDL uses the right list.
+点击左侧“生成 DDL”按钮生成建表脚本。|Click "Generate DDL" on the left to create the script.
+当前没有可保存的 SQL。|There is no SQL to save.
+没有可生成的表。|No tables to generate.
+正在生成 DDL|Generating DDL
+可选择文本 · Ctrl+C|Selectable text · Ctrl+C
+物理模型 · 建表脚本|Physical model · DDL script
+Schema / 数据库|Schema / Database
+目标数据库（可多选，已选 |Target database (multi-select, selected 
+写入预览|Written to preview
+已保存：|Saved: 
+已导入|Imported 
+保存建表脚本|Save DDL
+保存关系|Save Relation
+保存词根库|Save Word Roots
+导出词根|Export Roots
+导入词根|Import Roots
+读取词根文件失败：|Failed to read word root file: 
+写入词根文件失败：|Failed to write word root file: 
+词根库已导出：|Word roots exported: 
+词根库.csv|word-roots.csv
+红色|Red
+橙色|Orange
+黄色|Yellow
+绿色|Green
+蓝色|Blue
+靛色|Indigo
+紫色|Purple
+黑色|Black
+白色|White
+传统关系型数据库|Traditional RDBMS
+国产信创数据库|Domestic database
+大数据数仓|Data warehouse
+分析型数据库|Analytic database
+数据库已切换为 |Database switched to 
+已切换到|Switched to 
+切换模型层级|Switch model level
+切换数据库类型|Switch database type
+切换主键|Toggle primary key
+请将圆点拖到目标实体上|Drag the dot onto the target entity
+请输入字段英文名称。|Enter the field code.
+请输入字段中文名称。|Enter the field name.
+请填写实体逻辑名称。|Enter the entity logical name.
+请填写英文缩写。|Enter the abbreviation.
+请先创建分层区域|Create a region first
+请先填写逻辑名称。|Enter the logical name first.
+请先选择数据实体|Select an entity first
+请先选择一个模型区域|Select a model region first
+请先选择一个数据实体|Select an entity first
+请先在画布上选择一个字段|Select a field on the canvas first
+请选择所属区域。|Choose a region.
+请至少添加一个字段。|Add at least one field.
+请至少选择一个数据库。|Select at least one database.
+请至少选择一个数据实体。|Select at least one entity.
+区域名称不能为空。|Region name is required.
+区域名称已存在。|Region name already exists.
+全部模型  ·  |All models  ·  
+界面语言已切换|Language changed
+就绪|Ready
+开始导入|Import started
+可选实体|Available Entities
+已选实体|Selected Entities
+当前没有可保存的 SQL。|There is no SQL to save.
+确定删除关系“|Delete relation "
+确定删除区域“|Delete region "
+确定删除实体“|Delete entity "
+确定删除实体“订单原始”吗？\n该实体下的字段和关系也会被删除。|Delete entity "订单原始"? Its fields and relations will also be deleted.
+确定删除选中的 |Delete the selected 
+日期格式|Date Format
+删除关系「|Delete relation "
+删除区域「|Delete region "
+删除实体「|Delete entity "
+删除实体（|Delete entities (
+删除字段「|Delete field "
+上移区域|Move Region Up
+下移区域|Move Region Down
+设置字段字体颜色…|Set Field Font Color…
+生成 DDL 脚本|Generate DDL Script
+生成表与字段注释。|Generate table and column comments.
+索引变更|Index change
+索引名称重复：|Duplicate index name: 
+统计脚本|Statistics script
+拖到目标实体上以建立关系|Drag onto the target entity to create a relation
+拖动画布 · Ctrl+拖动框选多个实体|Drag canvas · Ctrl+drag to marquee-select entities
+拖动卡片调整位置 · 双击编辑 · 拖动右侧圆点建立关系|Drag cards to move · double-click to edit · drag the right dot to link
+外键 / 关系  |Foreign keys / Relations  
+唯一索引|Unique Index
+未命名模型|Untitled Model
+未知用户|unknown user
+未知主机|unknown host
+文本文件 (*.txt)\0*.txt\0所有文件 (*.*)\0*.*\0\0|Text files (*.txt)\0*.txt\0All files (*.*)\0*.*\0\0
+无法读取该 Excel 工作簿。|Cannot read this Excel workbook.
+无法读取模型文件。|Cannot read the model file.
+无法生成 PDF 报告。|Cannot generate the PDF report.
+无法写入该 Excel 工作簿。|Cannot write this Excel workbook.
+无法写入模型文件。|Cannot write the model file.
+物理表名“|Table name "
+物理外键（实线，并写入 DDL）|Physical FK (solid line, written to DDL)
+限定 Schema 前缀|Qualify schema prefix
+项目模型导出成功|Model exported successfully
+写入预览|Written to preview
+新建分层区域|New Region
+新建模型|New Model
+新建实体「|New entity "
+新建数据实体|New Entity
+新增字段「|Add field "
+新字段|New Field
+修改模型设置|Edit model settings
+修改实体背景色（|Change entity background color (
+修改字段「|Change field "
+修改字段字体颜色|Change field font color
+修改字段字体颜色（|Change field font color (
+修饰词|Modifier
+选择数据实体…|Select entities…
+选择需要生成 DDL 的数据实体|Select entities for DDL
+选择字段字体颜色|Field Font Color
+业务实体|Business Entity
+业务说明|Description
+一对多|One-to-Many
+一对一|One-to-One
+移动实体|Move entity
+已保存：|Saved: 
+已保存实体 |Saved entity 
+已补充 |Added 
+已撤销：|Undone: 
+已创建区域 |Region created 
+已创建实体 |Entity created 
+已从 Excel 导入 |Imported from Excel 
+已打开 |Opened 
+已导入|Imported
+已复制 |Copied 
+已复制到剪贴板|Copied to clipboard
+已复制实体 |Duplicated entity 
+已更新关系|Relation updated
+已更新区域|Region updated
+已恢复默认背景色|Default background restored
+已恢复上次未保存的模型|Recovered the unsaved model from last session
+已建立关系 |Relation created 
+已将实体「|Entity "
+已平铺当前区域实体|Region tiled
+已切换到|Switched to 
+已删除关系|Relation deleted
+已删除区域|Region deleted
+已删除实体|Entity deleted
+已删除选中实体|Selected entities deleted
+已新建空白模型，选择区域后开始创建实体|New blank model created. Select a region and start adding entities.
+已选 |Selected 
+已选实体|Selected Entities
+已选择字段「|Selected field "
+已粘贴 |Pasted 
+已重做|Redone
+英文名称|Code
+英文缩写|Abbreviation
+英文缩写 *|Abbreviation *
+英文缩写不合法。|Invalid abbreviation.
+由字段“|By field "
+语义说明|Semantics
+原生类型覆盖|Native type override
+源实体（1 端）|Source Entity (1)
+源实体和目标实体不能相同。|Source and target must differ.
+源实体为主表（1 端），目标实体为从表（N 端）；关闭外键后画布显示虚线，且不写 DDL 外键。|Source is the parent (1) and target is the child (N). With FK off the canvas shows a dashed line and no FK is written to DDL.
+在「|In "
+暂无区域，点击上方 + 创建|No regions yet - click + above
+暂无索引，点击“新增索引”|No indexes yet - click Add Index
+粘贴|Paste
+粘贴实体|Paste Entities
+长度|Length
+正在导入 Excel|Importing Excel
+正在生成 DDL|Generating DDL
+支持 ${layer}、${table}、${schema}、${bizdate}|Supports ${layer}, ${table}, ${schema}, ${bizdate}
+至少需要保留一个模型区域|Keep at least one model region.
+中文词根|Chinese Root
+中文词根 *|Chinese Root *
+中文词根不能为空。|Chinese root is required.
+中文名称|Name
+重命名区域|Rename Region
+重做|Redo
+重做：|Redone: 
+重做失败：|Redo failed: 
+主键|Primary Key
+主键编号|Primary Key Column
+主键标识|Primary Key
+主键索引|Primary Index
+主键索引由主键自动生成，不能删除。|Primary index is auto-generated and cannot be deleted.
+注释|Comment
+紫色|Purple
+自定义|Custom
+自动|Auto
+自动补充|Auto-fill
+自增|Auto Increment
+字段「|Field "
+字段备注|Field Comment
+字段定义|Field Definition
+字段逻辑名称不能为空。|Field logical name is required.
+字段属性|Field Properties
+字段物理名“|Field code "
+字段颜色|Color
+字段业务含义|Field Description
+字段英文名称 / 物理字段|Field Code / Physical Field
+字段英文名称已存在|Field code already exists
+字段中文名称|Field Name
+字段字体颜色|Field Font Color
+字段字体颜色（先选择字段）|Field Font Color (select a field first)
+字段字体颜色已更新|Field font color updated
+左侧选择后点击 > 移至右侧，生成 DDL 以右侧为准。|Pick on the left, move with >; DDL uses the right list.
+保存失败|Save Failed
+保存失败。|Save failed.
+保存数据模型|Save Model
+备注|Comment
+背景色会随 .dmt 与 Excel 保存。|Colors are saved in .dmt and Excel.
+编辑词根|Edit Word Root
+编辑关系「|Edit relation "
+编辑模型区域|Edit Region
+编辑实体|Edit Entity
+编辑实体「|Edit entity "
+编辑数据实体|Edit Entity
+编辑字段（名称 / 类型）…|Edit field (name / type)…
+变更日志|Change Log
+变更日志.txt|change-log.txt
+变更日志已导出：|Change log exported: 
+补充默认词根|Add Default Roots
+不保存|Don't Save
+查找实体|Find Entity
+橙色|Orange
+词根“|Word root "
+词根定义|Word Root Definition
+词根库|Word Roots
+词根库…|Word Roots…
+词根库已更新|Word roots updated
+存储格式|Storage Format
+打开模型…|Open Model…
+打开失败|Open Failed
+打开数据模型|Open Model
+大数据数仓|Data warehouse
+单击聚焦该区域 · 右键可重命名、排序或删除|Click to focus this region · right-click to rename, reorder or delete
+单库项目（|Single-DB project (
+当前没有可保存的 SQL。|No SQL to save.
+当前模型|Current Model
+当前模型有未保存的修改。\n\n保存后再继续，或者放弃修改。|The model has unsaved changes.\n\nSave before continuing, or discard them.
+当前区域还没有实体|No entities in this region yet
+当前区域至少需要两个实体才能建立关系|At least two entities are needed in this region
+当前字段字体|Current Field Font
+导出|Export
+导出 Excel|Export Excel
+导出 Excel / 模型报告|Export Excel / Report
+导出 Excel 工作簿…|Export Excel Workbook…
+导出 Excel 失败|Excel export failed
+导出 Excel…|Export Excel…
+导出变更日志|Export Change Log
+导出词根|Export Roots
+导出词根库|Export Word Roots
+导出模型报告|Export Model Report
+导出模型报告 (PDF)…|Export Model Report (PDF)…
+导出模型报告失败|Report export failed
+导出失败。|Export failed.
+导出文本|Export Text
+导入 Excel|Import Excel
+导入 Excel 失败|Excel import failed
+导入 Excel…|Import Excel…
+导入词根|Import Roots
+导入词根库|Import Word Roots
+点击右上角 + 自定义\n分层名称与识别色|Click + at the top right to customize\nlayer names and colors
+点击左侧“生成 DDL”按钮生成建表脚本。|Click "Generate DDL" on the left to create the script.
+靛色|Indigo
+调整区域顺序|Reorder Regions
+动作|Action
+读取词根文件失败：|Failed to read the word root file: 
+读取模型与选项|Read model and options
+度量|Measure
+多对多|Many-to-Many
+多库项目（|Multi-DB project (
+放大|Zoom In
+非空|Not Null
+分层编码 *|Layer Code *
+分层编码用于物理表名前缀与路径变量 ${layer}，例如 ODS、DWD、财务域。|Layer code is used as the physical table prefix and the ${layer} path variable, e.g. ODS, DWD, finance.
+分类|Category
+分区|Partition
+分区基础路径|Partition Base Path
+分区与存储（大数据数仓）|Partition & Storage (data warehouse)
+分区字段|Partition Field
+分析型数据库|Analytic database
+复制|Copy
+复制 SQL|Copy SQL
+复制到剪贴板失败。|Failed to copy to clipboard.
+复制实体|Duplicate Entity
+复制为图片 (PNG)|Copy as Image (PNG)
+概念模型|Conceptual
+概念实体|Conceptual entity
+跟随模型默认|Follow model default
+工具|Tools
+共享主键|Shared primary key
+勾选“启用”后可配置分区字段、日期格式、存储格式和分区路径。|Enable the partition to configure its field, date format, storage format and path.
+关闭|Close
+关系定义|Relation Definition
+关系基数|Cardinality
+关系名称|Relation Name
+关于 Data Model Management Tool|About Data Model Management Tool
+国产信创数据库|Domestic database
+黑色|Black
+红色|Red
+黄色|Yellow
+基本信息|Basic Info
+剪贴板中没有实体|No entities in the clipboard
+简体中文|Simplified Chinese
+建表对象  |Tables  
+建立关系|New Relation
+建立关系 (Ctrl+R)|New Relation (Ctrl+R)
+建立关系「|Create relation "
+建立实体关系|Create Entity Relation
+建立行号索引|Build line-number index
+界面语言|Language
+界面语言已切换|Language changed
+精度|Precision
+就绪|Ready
+开始导入|Import started
+可选|Optional
+可选实体|Available Entities
+可选择文本 · Ctrl+C|Selectable text · Ctrl+C
+可选字段|Available Fields
+快速编辑字段|Quick Edit Field
+蓝色|Blue
+类型|Type
+例如：CUST|e.g. CUST
+例如：ODS、DWD、DWS 或自定义编码|e.g. ODS, DWD, DWS or a custom code
+例如：客户|e.g. Customer
+例如：客户明细|e.g. Customer Detail
+例如：客户下单（可选）|e.g. Customer Order (optional)
+例如：客户主题域 / 汇总层|e.g. Customer domain / summary layer
+另存为…|Save As…
+留空按词根自动生成|Blank = auto-generate from roots
+留空自动映射|Blank = auto map
+逻辑名称|Logical Name
+逻辑名自动匹配词根|Logical names auto-match roots
+逻辑模型|Logical
+逻辑实体|Logical entity
+绿色|Green
+没有可撤销的操作|Nothing to undo
+没有可复制的实体|No entities to copy
+没有可生成的表。|No tables to generate.
+没有可重做的操作|Nothing to redo
+没有匹配的词根|No matching word root
+没有匹配的实体|No matching entity
+每个索引都需要名称和至少一个字段。|Each index needs a name and at least one field.
+模型|Model
+模型报告 PDF 已导出|Model report PDF exported
+模型变更日志|Model Change Log
+模型变更日志\r\n|Model Change Log\r\n
+模型名称|Model Name
+模型名称 *|Model Name *
+模型名称不能为空。|Model name is required.
+模型区域|Model Regions
+模型设置|Model Settings
+模型设置…|Settings…
+模型设置已更新|Settings updated
+模型说明|Model Description
+模型说明（可选）|Description (optional)
+模型已保存到 |Model saved to 
+模型与数据库|Model & Database
+模型作者|Author
+默认|Default
+默认词根已全部存在。|All default roots already exist.
+默认值|Default Value
+默认值（原样输出）|Default (verbatim)
+目标表持有外键|Target table holds the FK
+目标实体（N 端 / 外键表）|Target Entity (N / FK table)
+目标数据库（可多选，已选 |Target database (multi-select, selected 
+目标与选项|Target & Options
+平铺当前区域|Tile Region
+平铺当前区域 (Ctrl+L)|Tile Region (Ctrl+L)
+普通索引|Normal Index
+启用|Enabled
+启用分区后必须填写分区基础路径。|Partition base path is required when partition is enabled.
+启用分区后必须填写分区字段。|Partition field is required when partition is enabled.
+切换模型层级|Switch model level
+切换数据库类型|Switch database type
+切换主键|Toggle primary key
+请将圆点拖到目标实体上|Drag the dot onto the target entity
+请输入字段英文名称。|Enter the field code.
+请输入字段中文名称。|Enter the field name.
+请填写分层编码，例如 ODS、DWD 或自定义编码。|Enter a layer code, e.g. ODS, DWD or a custom code.
+请填写实体逻辑名称。|Enter the entity logical name.
+请填写英文缩写。|Enter the abbreviation.
+请先创建分层区域|Create a region first
+请先填写逻辑名称。|Enter the logical name first.
+请先选择数据实体|Select an entity first
+请先选择一个模型区域|Select a model region first
+请先选择一个数据实体|Select an entity first
+请先在画布上选择一个字段|Select a field on the canvas first
+请选择所属区域。|Choose a region.
+请选择源实体和目标实体。|Select source and target.
+请至少添加一个字段。|Add at least one field.
+请至少选择一个数据库。|Select at least one database.
+请至少选择一个数据实体。|Select at least one entity.
+区域名称 *|Region Name *
+区域名称不能为空。|Region name is required.
+区域名称已存在。|Region name already exists.
+区域完全自定义，可自由命名 ODS、明细层、汇总层、财务域等分层。|Regions are fully customizable: ODS, detail, summary, finance, etc.
+区域信息|Region Info
+取消|Cancel
+全部 |All 
+全部模型|All Models
+全部模型  ·  |All Models  ·  
+全部展开|Expand All
+全部折叠|Collapse All
+确定|OK
+确定删除关系“|Delete relation "
+确定删除区域“|Delete region "
+确定删除实体“|Delete entity "
+确定删除实体“订单原始”吗？\n该实体下的字段和关系也会被删除。|Delete entity "订单原始"? Its fields and relations will also be deleted.
+确定删除选中的 |Delete the selected 
+日期格式|Date Format
+删除|Delete
+删除关系|Delete Relation
+删除关系「|Delete relation "
+删除区域|Delete Region
+删除实体|Delete Entity
+删除实体（|Delete entities (
+删除实体「|Delete entity "
+删除选中|Delete Selected
+删除字段|Delete Field
+删除字段「|Delete field "
+上移区域|Move Region Up
+尚未创建区域|No regions yet
+尚无字段，点击“新增字段”开始|No fields yet - click Add Field
+设置字段字体颜色…|Set Field Font Color…
+生成 DDL|Generate DDL
+生成 DDL (Ctrl+G)|Generate DDL (Ctrl+G)
+生成 N:M 关系中间表|Generate N:M bridge table
+生成表与字段注释|Table & column comments
+生成范围|Scope
+生成分区与存储路径|Partition & storage paths
+生成关系中间表|Bridge tables
+生成建表脚本|Generate DDL
+生成建表脚本…|Generate DDL…
+生成建表语句|Generate CREATE TABLE
+生成外键约束|Foreign key constraints
+生成物理名|Generate Name
+时间|Time
+时间 · 用户@主机 · 操作内容|Time · User@Host · Action
+识别色|Color
+实体背景色|Entity Color
+实体背景色已更新|Entity background color updated
+实体逻辑名称 *|Entity Name *
+实体配色|Entity Colors
+实体业务含义|Entity Description
+实体至少需要保留一个字段。|An entity must keep at least one field.
+实体至少需要一个字段|An entity needs at least one field
+实体字体|Entity Font
+使用内置色板；默认表示自动配色|Built-in palette; Default = auto colors
+使用指南|Guide
+示例|Example
+示例：客户编号 → CUST_ID，销售金额 → SALE_AMT。|Example: Customer ID → CUST_ID, Sales Amount → SALE_AMT.
+示例模型 · 可另存为 .dmt|Sample model · can be saved as .dmt
+试试实体名、表名或字段名|Try an entity, table or field name
+视图|View
+适应|Fit
+适应画布|Fit Canvas
+适应画布 (Ctrl+0)|Fit Canvas (Ctrl+0)
+属性|Properties
+数仓存储根路径|Warehouse Root Path
+数据库|Database
+数据库类型|Database Type
+数据库已切换为 |Database switched to 
+数据类型|Type
+说明|Description
+搜索|Search
+搜索词根 / 缩写 / 说明|Search roots / abbreviations / descriptions
+搜索结果|Search Results
+搜索实体、表名或字段|Search entities, tables or fields
+缩小|Zoom Out
+所属区域|Region
+索引…|Indexes…
+索引变更|Index change
+索引定义（主键索引由主键自动生成，一个数据实体只能有一个主键索引。其他索引可按需定义）|Index definition (the primary index is auto-generated; one per entity; others as needed)
+索引名称|Index Name
+索引名称重复：|Duplicate index name: 
+索引设置|Indexes
+统计脚本|Statistics script
+退出|Exit
+拖到目标实体上以建立关系|Drag onto the target entity to create a relation
+拖动画布 · Ctrl+拖动框选多个实体|Drag canvas · Ctrl+drag to marquee-select
+拖动卡片调整位置 · 双击编辑 · 拖动右侧圆点建立关系|Drag to move · double-click to edit · drag the right dot to link
+外键 / 关系  |Foreign keys / Relations  
+唯一索引|Unique Index
+维护词根库|Word Roots
+未保存的修改|Unsaved Changes
+未命名|Untitled
+未命名模型|Untitled Model
+未命名模型 · 可另存为 .dmt|Untitled model · can be saved as .dmt
+未知用户|unknown user
+未知主机|unknown host
+文本文件 (*.txt)\0*.txt\0所有文件 (*.*)\0*.*\0\0|Text file (*.txt)\0*.txt\0All files (*.*)\0*.*\0\0
+文件|File
+无法读取该 Excel 工作簿。|Cannot read this Excel workbook.
+无法读取模型文件。|Cannot read the model file.
+无法生成 PDF 报告。|Cannot generate the PDF report.
+无法写入该 Excel 工作簿。|Cannot write this Excel workbook.
+无法写入模型文件。|Cannot write the model file.
+物理表名|Table Name
+物理表名“|Table name "
+物理模型|Physical
+物理模型 · 建表脚本|Physical model · DDL script
+物理外键（实线，并写入 DDL）|Physical FK (solid, written to DDL)
+物理字段|Physical Field
+下移区域|Move Region Down
+限定 Schema 前缀|Qualify schema prefix
+项目模型导出成功|Model exported successfully
+小数位|Scale
+写入词根文件失败：|Failed to write the word root file: 
+写入预览|Written to preview
+新建分层区域|New Region
+新建模型|New Model
+新建模型区域|New Region
+新建区域|New Region
+新建实体|New Entity
+新建实体 (Ctrl+E)|New Entity (Ctrl+E)
+新建实体「|New entity "
+新建数据实体|New Entity
+新增词根|Add Root
+新增索引|Add Index
+新增字段|Add Field
+新增字段「|Add field "
+新字段|New Field
+修改模型设置|Edit model settings
+修改实体背景色（|Change entity background color (
+修改字段「|Change field "
+修改字段字体颜色|Change field font color
+修改字段字体颜色（|Change field font color (
+修饰词|Modifier
+选择数据实体|Select Entities
+选择数据实体…|Select entities…
+选择数据实体背景色|Entity Background Color
+选择需要生成 DDL 的数据实体|Select entities for DDL
+选择字段字体颜色|Field Font Color
+业务实体|Business Entity
+业务说明|Description
+一对多|One-to-Many
+一对一|One-to-One
+移动实体|Move entity
+已保存：|Saved: 
+已保存实体 |Saved entity 
+已补充 |Added 
+已撤销：|Undone: 
+已创建区域 |Region created 
+已创建实体 |Entity created 
+已从 Excel 导入 |Imported from Excel 
+已打开 |Opened 
+已导入|Imported
+已复制 |Copied 
+已复制到剪贴板|Copied to clipboard
+已复制实体 |Duplicated entity 
+已更新关系|Relation updated
+已更新区域|Region updated
+已恢复默认背景色|Default background restored
+已恢复上次未保存的模型|Recovered the unsaved model from the previous session
+已建立关系 |Relation created 
+已将实体「|Entity "
+已平铺当前区域实体|Region tiled
+已切换到|Switched to 
+已删除关系|Relation deleted
+已删除区域|Region deleted
+已删除实体|Entity deleted
+已删除选中实体|Selected entities deleted
+已新建空白模型，选择区域后开始创建实体|New blank model created. Select a region to start adding entities.
+已选 |Selected 
+已选实体|Selected Entities
+已选择字段「|Selected field "
+已粘贴 |Pasted 
+已重做|Redone
+英文名称|Code
+英文缩写|Abbreviation
+英文缩写 *|Abbreviation *
+英文缩写不合法。|Invalid abbreviation.
+由字段“|By field "
+语义说明|Semantics
+原生类型覆盖|Native type override
+源实体（1 端）|Source Entity (1)
+源实体和目标实体不能相同。|Source and target must differ.
+源实体为主表（1 端），目标实体为从表（N 端）；关闭外键后画布显示虚线，且不写 DDL 外键。|Source is the parent (1), target is the child (N). With FK off, the canvas shows a dashed line and no FK is written.
+在「|In "
+暂无区域，点击上方 + 创建|No regions yet - click + above
+暂无索引，点击“新增索引”|No indexes yet - click Add Index
+粘贴|Paste
+粘贴实体|Paste Entities
+长度|Length
+正在导入 Excel|Importing Excel
+正在生成 DDL|Generating DDL
+支持 ${layer}、${table}、${schema}、${bizdate}|Supports ${layer}, ${table}, ${schema}, ${bizdate}
+至少需要保留一个模型区域|Keep at least one model region.
+中文词根|Chinese Root
+中文词根 *|Chinese Root *
+中文词根不能为空。|Chinese root is required.
+中文名称|Name
+重命名区域|Rename Region
+重做|Redo
+重做：|Redone: 
+重做失败：|Redo failed: 
+主键|Primary Key
+主键编号|Primary Key Column
+主键标识|Primary Key
+主键索引|Primary Index
+主键索引由主键自动生成，不能删除。|Primary index is auto-generated and cannot be deleted.
+注释|Comment
+紫色|Purple
+自定义|Custom
+自动|Auto
+自动补充|Auto-fill
+自增|Auto Increment
+字段「|Field "
+字段备注|Field Comment
+字段定义|Field Definition
+字段逻辑名称不能为空。|Field logical name is required.
+字段属性|Field Properties
+字段物理名“|Field code "
+字段颜色|Color
+字段业务含义|Field Description
+字段英文名称 / 物理字段|Field Code / Physical Field
+字段英文名称已存在|Field code already exists
+字段中文名称|Field Name
+字段字体颜色|Field Font Color
+字段字体颜色（先选择字段）|Field Font Color (select a field first)
+字段字体颜色已更新|Field font color updated
+左侧选择后点击 > 移至右侧，生成 DDL 以右侧为准。|Pick on the left, move with >; DDL uses the right list.
+”吗？|"?
+”使用。|" is in use.
+”已被实体“|" is already used by entity "
+”已存在。|" already exists.
+”重复，请先合并。|" is duplicated; merge it first.
+”重复，请修改后再保存。|" is duplicated; change it and save again.
+”自动添加，请完善英文缩写|" was added automatically; please complete the abbreviation
+」备注变更|" comment changed
+」复制为图片|" copied as image
+」类型 |" type 
+」颜色 |" color 
+」主键变更|" primary key changed
+」· 拖动移动实体 · 双击编辑 · 右键设置主键/颜色|" · drag to move · double-click to edit · right-click for PK/color
+」中创建实体，双击实体即可编辑字段与属性。|" to create entities; double-click to edit fields and properties.
+」，新增词根 |", added 
+ 个词根| word roots
+\n同时会删除 |\nThis will also delete 
+\n该区域中的 |\nAll 
+ 条关联关系。| related relations.
+ 个实体及其关系也会被删除。| entities and their relations will also be deleted.
+ 个实体吗？| entities?
+ 个，更新 |, updated 
+等共 |and more, 
+ 项| items
+ 行| lines
+ 个）|)
+_模型报告.pdf|_model_report.pdf
+_模型数据.xlsx|_model_data.xlsx
+SQL 脚本 (*.sql)\0*.sql\0所有文件 (*.*)\0*.*\0\0|SQL script (*.sql)\0*.sql\0All files (*.*)\0*.*\0\0
+Excel 工作簿 (*.xlsx)\0*.xlsx\0所有文件 (*.*)\0*.*\0\0|Excel workbook (*.xlsx)\0*.xlsx\0All files (*.*)\0*.*\0\0
+CSV 词根文件 (*.csv)\0*.csv\0所有文件 (*.*)\0*.*\0\0|CSV word roots (*.csv)\0*.csv\0All files (*.*)\0*.*\0\0
+PDF 文档 (*.pdf)\0*.pdf\0所有文件 (*.*)\0*.*\0\0|PDF document (*.pdf)\0*.pdf\0All files (*.*)\0*.*\0\0
+Data Model Management Tool 模型文件 (*.dmt)\0*.dmt\0所有文件 (*.*)\0*.*\0\0|Data Model Management Tool model (*.dmt)\0*.dmt\0All files (*.*)\0*.*\0\0
+Data Model Management Tool 使用指南|Data Model Management Tool Guide
+版本 1.0 · 原生 C++17 / Win32 / GDI+|Version 1.0 · Native C++17 / Win32 / GDI+
+本地数据模型管理工具，支持分层区域、实体字段、关系、索引、词根库、Excel 往返、|Local data-model tool with layered regions, entities, fields, relations, indexes, word roots, Excel round-trip,
+18 种数据库方言 DDL、模型报告 PDF 和 .dmt 加密模型文件。\n\n|18 SQL dialects, PDF model reports and encrypted .dmt model files.\n\n
+1. 左侧选择区域，工具栏新建实体；双击实体编辑。\n|1. Pick a region on the left, then New Entity on the toolbar; double-click an entity to edit.\n
+2. 拖动卡片调整位置；拖右侧圆点建立关系；Ctrl+滚轮缩放画布。\n|2. Drag cards to move; drag the right dot to link; Ctrl+wheel to zoom.\n
+3. 双击字段打开快速编辑；右键设置字段颜色或切换主键。\n|3. Double-click a field to quick-edit; right-click to set its color or toggle the PK.\n
+4. 文件 → 导入 Excel 可批量导入；导入大量实体会自动平铺。\n|4. File → Import Excel for bulk import; large imports are tiled automatically.\n
+5. 生成 DDL 时先选择实体，再点击“生成 DDL”；可复制或保存 SQL。\n|5. For DDL, first select entities, then click "Generate DDL"; copy or save the SQL.\n
+6. 文件 → 导出模型报告可生成 PDF；Ctrl+S 保存 .dmt。|6. File → Export Model Report creates a PDF; Ctrl+S saves the .dmt.
+词根,缩写,分类,说明\r\n|root,abbr,category,description\r\n
+词根库.csv|word-roots.csv
+「|"
+」|"
+“|"
+”|"
+（|(
+）|)
+，|, 
+。|. 
+；|; 
+：|: 
+？|?
+！|!
+、|, 
+副本|Copy
+颜色|color
+主键变更|primary key changed
+缩写|abbr
+载入|Loading
+失败|failed
+按住|Hold
+拖动|drag
+框选|marquee-select
+多个|multiple
+批量|bulk
+大量|large
+滚轮|wheel
+缩放|zoom
+右侧|right side
+工具栏|toolbar
+双击|double-click
+右键|right-click
+点击|click
+修改|changes
+放弃|discard
+继续|continue
+再继续|to continue
+或者|or
+分层名称|layer names
+设置|set
+打开|open
+切换|toggle
+写入|write
+读取|read
+保存|save
+预览|preview
+脚本|script
+报告|report
+路径|path
+格式|format
+存储|storage
+长度|length
+精度|precision
+名称|name
+说明|description
+备注|comment
+类型|type
+示例|example
+版本|version
+作者|Author
+项目|project
+当前|current
+目标|target
+字段定义|field definition
+字段列表|field list
+数据|data
+表名|table name
+值|value
+时间|time
+用户|user
+主机|host
+操作|action
+内容|content
+逻辑名称 *|Logical Name *
+物理名称|Physical Name
+物理名称 *|Physical Name *
+搜索逻辑名称 / 物理名称 / 说明|Search logical / physical names or descriptions
+逻辑名称与物理名称|Logical & Physical Names
+逻辑名称决定物理命名，例如 客户编号 → CUST_ID、销售金额 → SALE_AMT。|Logical names drive physical names, e.g. Customer ID → CUST_ID, Sales Amount → SALE_AMT.
+个词根|word roots
+目标数据库|Target Database
+未分组|Ungrouped
+N:M 桥接表|N:M Bridge Tables
+脚本结束|End of Script
+，建议基路径|, suggested base path
+数据目录由 storage_policy 管理，建议基路径|Data directory is managed by storage_policy; suggested base path
+English|English
+Data Model Management Tool 模型文件 (*.dmt)|Data Model Management Tool Model (*.dmt)
+所有文件 (*.*)|All files (*.*)
+Excel 工作簿 (*.xlsx)|Excel Workbook (*.xlsx)
+PDF 文档 (*.pdf)|PDF Document (*.pdf)
+CSV 词根文件 (*.csv)|CSV Word-Root File (*.csv)
+SQL 脚本 (*.sql)|SQL Script (*.sql)
+文本文件 (*.txt)|Text File (*.txt)
+导入词根库|Import Word Roots
+导出词根库|Export Word Roots
+导出 SQL|Export SQL
+小数|Decimal
+时间|Time

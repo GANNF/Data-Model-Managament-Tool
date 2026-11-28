@@ -1,0 +1,63 @@
+Data Model Management Tool 1.0 · 自检报告
+生成时间: 2026-11-27 17:58:39
+工作目录: D:\Data Modeler
+
+[PASS] 示例模型包含 4 个区域
+[PASS] 示例模型包含 9 个实体
+[PASS] 示例模型包含 6 条关系
+[PASS] 内置词根数量不少于 30
+[PASS] 保存 .dmt 单文件模型
+[PASS] 加载 .dmt 单文件模型
+[PASS] 实体数量往返一致
+[PASS] 关系数量往返一致
+[PASS] 词根数量往返一致
+[PASS] 分区设置往返保留
+[PASS] 分区路径模板往返保留
+[PASS] .dmt 使用 AES 加密容器
+[PASS] .dmt 明文内容不可见
+[PASS] .dmt 文件头包含保存时间
+[PASS] 导出 Excel 工作簿 (.xlsx)
+[PASS] 导入 Excel 工作簿 (.xlsx)
+[PASS] Excel 区域、实体、字段、关系、模型设置往返一致
+[PASS] 导出模型报告 PDF
+[PASS] PDF 报告包含有效文件头与内容
+[PASS] 词根生成：客户订单金额 → CUST_ORDER_AMT
+[PASS] 特殊字符模型保存
+[PASS] 特殊字符模型加载
+[PASS] 引号与换行内容往返一致
+[PASS] DDL 生成 · Oracle Database
+[PASS] Oracle 使用 VARCHAR2
+[PASS] Oracle 生成注释语句
+[PASS] DDL 生成 · IBM Db2
+[PASS] DDL 生成 · Microsoft SQL Server
+[PASS] SQL Server 使用 NVARCHAR
+[PASS] SQL Server 生成扩展属性注释
+[PASS] DDL 生成 · MySQL
+[PASS] MySQL 生成 InnoDB 表选项
+[PASS] MySQL 生成外键
+[PASS] MySQL 生成多对多中间表
+[PASS] DDL 生成 · PostgreSQL
+[PASS] PostgreSQL 使用 NUMERIC
+[PASS] DDL 生成 · 高斯数据库 GaussDB
+[PASS] 高斯生成 COMMENT ON
+[PASS] DDL 生成 · GoldenDB
+[PASS] DDL 生成 · GBase 8a
+[PASS] DDL 生成 · 达梦 DM8
+[PASS] 达梦使用 VARCHAR2
+[PASS] DDL 生成 · TiDB
+[PASS] DDL 生成 · TDSQL
+[PASS] DDL 生成 · OceanBase
+[PASS] DDL 生成 · Apache Hive
+[PASS] Hive 生成 LOCATION 分区路径
+[PASS] Hive 生成分区字段
+[PASS] Hive 生成分区挂载语句
+[PASS] DDL 生成 · Apache Spark SQL
+[PASS] Spark 生成 USING PARQUET
+[PASS] Spark 生成分区子句
+[PASS] DDL 生成 · ClickHouse
+[PASS] DDL 生成 · StarRocks
+[PASS] DDL 生成 · Apache Doris
+[PASS] DDL 生成 · 阿里云 MaxCompute
+[PASS] DDL 选项可关闭 DROP/外键
+
+总计: 57 通过, 0 失败
